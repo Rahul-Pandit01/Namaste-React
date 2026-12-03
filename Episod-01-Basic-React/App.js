@@ -1,22 +1,17 @@
-      import React from "react";
-      import ReactDOM from "react-dom/client";
-      
-      const parent=React.createElement('div',{id:'parent'},
+import React from "react";
+import ReactDOM from "react-dom/client";
 
-      React.createElement('div',{id:'child'},
+const TitleComponent = () =>{
+  return  <h1> Namaste React using jsx 🚀🚀 </h1>
+}
 
-        [ React.createElement('h1',{},"i'm an h1 tag"),
-          React.createElement('h2',{},"i am h2 tag")
-        ]
+const HeadingComponent = () => (
+    <div className="container">
+      <TitleComponent/>
+      <h1>Namaste React Functional Component</h1>
+    </div>
+);
 
-      ),React.createElement('div',{id:'child'},
+const root=ReactDOM.createRoot(document.querySelector("#root"));
 
-        [ React.createElement('h1',{},"i'm an h1 tag"),
-          React.createElement('h2',{},"i am h2 tag")
-        ]
-      )
-    );
-    
-    const root=ReactDOM.createRoot(document.querySelector('#root'));
-    
-    root.render(parent);
+root.render(<HeadingComponent/>);
