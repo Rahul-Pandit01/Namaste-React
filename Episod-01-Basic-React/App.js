@@ -8,6 +8,8 @@ const TitleComponent = () =>{
 const HeadingComponent = () => (
     <div className="container">
       <TitleComponent/>
+      {TitleComponent()}
+      <TitleComponent></TitleComponent>
       <h1>Namaste React Functional Component</h1>
     </div>
 );
